@@ -1,0 +1,619 @@
+{
+ "generatedAt": "2026-12-12T12:30:12.541Z",
+ "items": [
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/can-you-order-the-reading-wars",
+   "url": "https://michaelbhorn.substack.com/p/can-you-order-the-reading-wars",
+   "title": "Can you order the reading wars?",
+   "summary": "Noah Webster to the National Reading Panel.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-12T08:05:26.000Z",
+   "fetched_at": "2026-12-12T12:30:05.439Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/review-co-existence-the-next-phase",
+   "url": "https://aiedusimplified.substack.com/p/review-co-existence-the-next-phase",
+   "title": "Review: Co-Existence: The Next Phase of AI by Ethan Mollick",
+   "summary": "Sharing some thoughts on Mollick’s new book...",
+   "author": "Lance Eaton",
+   "published_at": "2026-12-10T10:30:38.000Z",
+   "fetched_at": "2026-12-10T12:30:05.429Z"
+  },
+  {
+   "source_id": "edtechie",
+   "guid": "https://blog.edtechie.net/?p=14638",
+   "url": "https://blog.edtechie.net/metaphor/technology-rollback/",
+   "title": "Technology rollback",
+   "summary": "It is, of course, impossible to un-invent technology, or pretend it doesn’t exist. Which tends to make the story of technology adoption seem like one of continual progression, a unidirectional arrow like time itself. But is that always the case? And can we learn anything from when it doesn’t hold true? I have two…",
+   "author": "mweller",
+   "published_at": "2026-12-09T16:12:58.000Z",
+   "fetched_at": "2026-12-10T12:30:05.429Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/the-missed-opportunities-to-learn",
+   "url": "https://michaelbhorn.substack.com/p/the-missed-opportunities-to-learn",
+   "title": "The Missed Opportunities to Learn from Unshared ‘Failures’",
+   "summary": "I coauthored this piece with Steven K. Johnson.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-09T16:01:58.000Z",
+   "fetched_at": "2026-12-10T12:30:05.430Z"
+  },
+  {
+   "source_id": "danmeyer",
+   "guid": "https://danmeyer.substack.com/p/five-ways-well-know-ai-tutors-are",
+   "url": "https://danmeyer.substack.com/p/five-ways-well-know-ai-tutors-are",
+   "title": "Five Ways We’ll Know AI Tutors Are Ready for Primetime",
+   "summary": "Notes on Stanford Learning Accelerator’s Impact Summit.",
+   "author": "Dan Meyer",
+   "published_at": "2026-12-09T13:03:33.000Z",
+   "fetched_at": "2026-12-10T12:30:05.813Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4930",
+   "url": "https://teaforteaching.com/475-flipped-learning/",
+   "title": "475. Flipped Learning",
+   "summary": "Flipped learning approaches have become increasingly common in recent years and has increasingly become the focus of research. In this episode, Robert Talbert joins us to discuss these research findings and a forthcoming resource that serves as a guide to effective use of this approach. Robert is the Executive…",
+   "author": "admin",
+   "published_at": "2026-12-09T11:00:52.000Z",
+   "fetched_at": "2026-12-09T12:30:05.734Z"
+  },
+  {
+   "source_id": "mikecaulfield",
+   "guid": "https://mikecaulfield.substack.com/p/the-simple-model-i-use-to-power-automated",
+   "url": "https://mikecaulfield.substack.com/p/the-simple-model-i-use-to-power-automated",
+   "title": "The simple model I use to power automated fact-checks",
+   "summary": "How to use a modified Toulminian structure to produce near-perfect fact-checks",
+   "author": "Mike Caulfield",
+   "published_at": "2026-12-09T05:08:33.000Z",
+   "fetched_at": "2026-12-09T12:30:05.431Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/new-publication-teaching-ai-an-ai",
+   "url": "https://aiedusimplified.substack.com/p/new-publication-teaching-ai-an-ai",
+   "title": "New Publication: Teaching AI: An AI Syllabi Collection",
+   "summary": "Two syllabi shared, an open collection, and a range of fellow authors on teaching with AI...",
+   "author": "Lance Eaton",
+   "published_at": "2026-12-08T10:30:38.000Z",
+   "fetched_at": "2026-12-08T12:30:05.409Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/keepers-of-the-game-whats-the-role",
+   "url": "https://michaelbhorn.substack.com/p/keepers-of-the-game-whats-the-role",
+   "title": "Keepers of the Game: What's the Role for College Presidents in Athletics?",
+   "summary": "Gordon Jones, president of the College of Western Idaho, joined me to unpack the rapidly shifting landscape of college athletics.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-07T15:10:31.000Z",
+   "fetched_at": "2026-12-08T12:30:05.410Z"
+  },
+  {
+   "source_id": "mikecaulfield",
+   "guid": "https://mikecaulfield.substack.com/p/ai-and-the-death-of-the-indexical",
+   "url": "https://mikecaulfield.substack.com/p/ai-and-the-death-of-the-indexical",
+   "title": "AI and the death of the indexical",
+   "summary": "A bit of Peircean musing",
+   "author": "Mike Caulfield",
+   "published_at": "2026-12-06T18:31:14.000Z",
+   "fetched_at": "2026-12-07T12:30:05.410Z"
+  },
+  {
+   "source_id": "marcwatkins",
+   "guid": "https://marcwatkins.substack.com/p/ai-detection-is-not-inevitable",
+   "url": "https://marcwatkins.substack.com/p/ai-detection-is-not-inevitable",
+   "title": "AI Detection Is Not Inevitable",
+   "summary": "Marc Andreessen, of Andreessen Horowitz, once said in his Techno-Optimist Manifesto that the enemy of innovation is bad ideas that elevate “trust and safety”, “tech ethics”, and “social responsibility.” Andreessen, a major investor in OpenAI and Eleven Labs, believes AI will lead to abundance, and anything that slows…",
+   "author": "Marc Watkins",
+   "published_at": "2026-12-06T13:49:53.000Z",
+   "fetched_at": "2026-12-07T12:30:05.409Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/do-you-know-educations-historic-firsts",
+   "url": "https://michaelbhorn.substack.com/p/do-you-know-educations-historic-firsts",
+   "title": "Do you know education's historic firsts?",
+   "summary": "The first Black American PhD.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-05T09:03:29.000Z",
+   "fetched_at": "2026-12-05T12:30:05.396Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/a-provosts-ouster-over-ai-and-the",
+   "url": "https://michaelbhorn.substack.com/p/a-provosts-ouster-over-ai-and-the",
+   "title": "A Provost’s Ouster Over AI and the School Choice Fight that’s Missing a Huge Opportunity for Public Schools",
+   "summary": "In the Washington Examiner, Thomas Arnett and I penned a piece arguing that the debate over school choice has too often been framed as a zero-sum contest between public and private education.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-04T14:47:27.000Z",
+   "fetched_at": "2026-12-05T12:30:05.396Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/tools-that-actually-help-students",
+   "url": "https://aiedusimplified.substack.com/p/tools-that-actually-help-students",
+   "title": "\"Tools that actually help students learn without doing the work for them.\"",
+   "summary": "Part 2 of an interview with Antonia Levy.",
+   "author": "Lance Eaton",
+   "published_at": "2026-12-03T10:30:50.000Z",
+   "fetched_at": "2026-12-03T12:30:05.471Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/which-non-4-year-college-options",
+   "url": "https://michaelbhorn.substack.com/p/which-non-4-year-college-options",
+   "title": "Which non-4-year college options have a positive return on investment?",
+   "summary": "Which alternatives to a four-year degree actually pay off?",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-03T08:46:28.000Z",
+   "fetched_at": "2026-12-03T12:30:05.472Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/the-humans-are-missing-from-the-precision",
+   "url": "https://michaelbhorn.substack.com/p/the-humans-are-missing-from-the-precision",
+   "title": "The Humans are Missing from the Precision Core",
+   "summary": "What happens when you design a high school where students advance as they master material, but colleges still want conventional transcripts and states still count seat time?",
+   "author": "Michael B. Horn",
+   "published_at": "2026-12-02T15:39:31.000Z",
+   "fetched_at": "2026-12-03T12:30:05.472Z"
+  },
+  {
+   "source_id": "danmeyer",
+   "guid": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math",
+   "url": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math",
+   "title": "Google’s AI Overview Is Killing Math Practice Software",
+   "summary": "88% of Khan Academy exercises are “AI susceptible.”",
+   "author": "Dan Meyer",
+   "published_at": "2026-12-02T12:13:28.000Z",
+   "fetched_at": "2026-12-02T12:30:05.789Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4923",
+   "url": "https://teaforteaching.com/474-ai-and-cognitive-offloading/",
+   "title": "474. AI and Cognitive Offloading",
+   "summary": "When ChatGPT first appeared in November 2022, faculty had strong emotional responses, both positive and negative, without a clear understanding of the trajectory and impact of generative AI. In this episode, Jason Lodge and Leslie Loble join us to discuss their study evaluating available evidence on how generative AI…",
+   "author": "admin",
+   "published_at": "2026-12-02T11:00:11.000Z",
+   "fetched_at": "2026-12-02T12:30:05.797Z"
+  },
+  {
+   "source_id": "edtechie",
+   "guid": "https://blog.edtechie.net/?p=14622",
+   "url": "https://blog.edtechie.net/books/nov-2026-round-up/",
+   "title": "Nov 2026 round-up",
+   "summary": "Maren and I both had a cold this month and after feeling rough for over a week, Maren joked, “do you think it’s Covid?” We had some old (but still valid) Covid tests, so took one and those old double lines appeared again. It wasn’t anywhere near as bad as the old skool 2020 version, but it brought back all those…",
+   "author": "mweller",
+   "published_at": "2026-11-30T11:34:03.000Z",
+   "fetched_at": "2026-11-30T12:30:05.432Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/facilitating-an-ai-conversation",
+   "url": "https://aiedusimplified.substack.com/p/facilitating-an-ai-conversation",
+   "title": "Facilitating an AI Conversation",
+   "summary": "From concerns to values ot place to action...",
+   "author": "Lance Eaton",
+   "published_at": "2026-11-30T10:30:50.000Z",
+   "fetched_at": "2026-11-30T12:30:05.433Z"
+  },
+  {
+   "source_id": "mikecaulfield",
+   "guid": "https://mikecaulfield.substack.com/p/new-ai-information-literacy-videos",
+   "url": "https://mikecaulfield.substack.com/p/new-ai-information-literacy-videos",
+   "title": "New AI Information Literacy Videos Released (starring, in part, me)",
+   "summary": "A little over a year ago I spent two in-depth weeks using the freely available AI tools to look at as many online claims as possible.",
+   "author": "Mike Caulfield",
+   "published_at": "2026-11-29T22:17:15.000Z",
+   "fetched_at": "2026-11-30T12:30:05.434Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/how-well-do-you-know-the-history-9f7",
+   "url": "https://michaelbhorn.substack.com/p/how-well-do-you-know-the-history-9f7",
+   "title": "How well do you know the history of the teaching profession?",
+   "summary": "Normal schools to teaching standards.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-28T11:53:26.000Z",
+   "fetched_at": "2026-11-28T12:30:05.470Z"
+  },
+  {
+   "source_id": "moodle",
+   "guid": "https://moodle.com/?p=282207",
+   "url": "https://moodle.com/news/moodle-premium-certified-partner-expands-into-singapore/",
+   "title": "Moodle Premium Certified Partner expands into Singapore",
+   "summary": "The post Moodle Premium Certified Partner expands into Singapore appeared first on Moodle.",
+   "author": "Niamh McCollum",
+   "published_at": "2026-11-25T16:09:49.000Z",
+   "fetched_at": "2026-11-26T12:30:05.389Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/why-education-is-not-ready-for-precision",
+   "url": "https://michaelbhorn.substack.com/p/why-education-is-not-ready-for-precision",
+   "title": "Why Education Is Not Ready for Precision Learning",
+   "summary": "I’ve spent my whole career in education advocating for a system that helps ensure each student can build their passions, fulfill their potential, and live a life of purpose.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-25T15:09:09.000Z",
+   "fetched_at": "2026-11-26T12:30:05.421Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4920",
+   "url": "https://teaforteaching.com/473-pluralism-fellows/",
+   "title": "473. Pluralism Fellows",
+   "summary": "Providing students with exposure to diverse ideas and disciplinary approaches can feel challenging in a polarized society. In this episode, Jason Zenor joins us to discuss how faculty pluralism fellows can be used to help create a culture supporting civil discourse and the free exchange of ideas. Jason is a professor…",
+   "author": "admin",
+   "published_at": "2026-11-25T11:00:32.000Z",
+   "fetched_at": "2026-11-30T12:30:05.944Z"
+  },
+  {
+   "source_id": "annamills",
+   "guid": "https://annamills.substack.com/p/writing-for-connection-and-agency",
+   "url": "https://annamills.substack.com/p/writing-for-connection-and-agency",
+   "title": "Writing for Connection and Agency",
+   "summary": "My interview with a good friend about his memoir shows where AI is largely irrelevant",
+   "author": "Anna Mills",
+   "published_at": "2026-11-25T00:53:32.000Z",
+   "fetched_at": "2026-11-25T12:30:05.786Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/less-about-how-i-dont-use-it-and",
+   "url": "https://aiedusimplified.substack.com/p/less-about-how-i-dont-use-it-and",
+   "title": "\"...less about how I don't use it and more about how I'm constantly aware, while I work with AI...\"",
+   "summary": "Part 1 of an interview with faculty developer, educator, and doctoral student, Antonia Levy",
+   "author": "Lance Eaton",
+   "published_at": "2026-11-24T10:14:21.000Z",
+   "fetched_at": "2026-11-24T12:30:05.440Z"
+  },
+  {
+   "source_id": "moodle",
+   "guid": "https://moodle.com/?p=282196",
+   "url": "https://moodle.com/news/wooclap-is-now-a-moodle-certified-integration/",
+   "title": "Wooclap is now a Moodle Certified Integration",
+   "summary": "The post Wooclap is now a Moodle Certified Integration appeared first on Moodle.",
+   "author": "Niamh McCollum",
+   "published_at": "2026-11-24T09:15:29.000Z",
+   "fetched_at": "2026-11-24T12:30:05.405Z"
+  },
+  {
+   "source_id": "mikecaulfield",
+   "guid": "https://mikecaulfield.substack.com/p/manual-fact-checking-is-over",
+   "url": "https://mikecaulfield.substack.com/p/manual-fact-checking-is-over",
+   "title": "Manual fact-checking is over",
+   "summary": "It’s not even that the future is AI-first fact-checking; it’s already our present.",
+   "author": "Mike Caulfield",
+   "published_at": "2026-11-23T15:39:08.000Z",
+   "fetched_at": "2026-11-24T12:30:05.442Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/the-entrepreneurs-creating-more-learning",
+   "url": "https://michaelbhorn.substack.com/p/the-entrepreneurs-creating-more-learning",
+   "title": "The Entrepreneurs Creating More Learning Communities for More Children",
+   "summary": "Who are the unsung heroes reinventing American education—and what’s standing in their way?",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-23T15:21:04.000Z",
+   "fetched_at": "2026-11-24T12:30:05.441Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241838",
+   "url": "https://corp.kaltura.com/blog/popular-webinar-software-for-virtual-events/",
+   "title": "Best Webinar Software for Virtual Events: Top 8 in 2026",
+   "summary": "The post Best Webinar Software for Virtual Events: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-23T09:23:53.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241820",
+   "url": "https://corp.kaltura.com/blog/ai-avatar-platforms-for-virtual-spokesperson-videos/",
+   "title": "Best AI Avatar Platforms for Virtual Spokesperson Videos: Top 8 in 2026",
+   "summary": "The post Best AI Avatar Platforms for Virtual Spokesperson Videos: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-23T09:20:39.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241802",
+   "url": "https://corp.kaltura.com/blog/best-ai-virtual-avatar-tools-for-corporate-videos/",
+   "title": "Best AI Virtual Avatar Tools for Corporate Videos: Top 8 in 2026",
+   "summary": "The post Best AI Virtual Avatar Tools for Corporate Videos: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-23T09:17:41.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/can-you-ace-assessment-and-access",
+   "url": "https://michaelbhorn.substack.com/p/can-you-ace-assessment-and-access",
+   "title": "Can you ace assessment and access?",
+   "summary": "Gatekeepers and open doors.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-21T11:51:15.000Z",
+   "fetched_at": "2026-11-21T12:30:06.296Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/why-sports-shouldnt-be-extracurricular",
+   "url": "https://michaelbhorn.substack.com/p/why-sports-shouldnt-be-extracurricular",
+   "title": "Why Sports Shouldn’t be ‘Extracurricular,’ the Future of University Research, & Choose Innovation over Invention",
+   "summary": "College leaders often view athletics as a side issue, separate from the core educational mission of the institution.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-20T14:23:34.000Z",
+   "fetched_at": "2026-11-21T12:30:06.296Z"
+  },
+  {
+   "source_id": "mikecaulfield",
+   "guid": "https://mikecaulfield.substack.com/p/the-model-library-approach-to-prompting",
+   "url": "https://mikecaulfield.substack.com/p/the-model-library-approach-to-prompting",
+   "title": "The “Model Library” Approach to Prompting",
+   "summary": "And the buried lede: A new image fact-checking prompt/agent",
+   "author": "Mike Caulfield",
+   "published_at": "2026-11-20T04:24:06.000Z",
+   "fetched_at": "2026-11-20T12:30:05.211Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241783",
+   "url": "https://corp.kaltura.com/blog/leading-ai-avatar-solutions-for-presentations/",
+   "title": "Leading AI Avatar Solutions for Presentations: Top 8 in 2026",
+   "summary": "The post Leading AI Avatar Solutions for Presentations: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-19T09:39:26.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/light-students-up-the-need-to-build",
+   "url": "https://michaelbhorn.substack.com/p/light-students-up-the-need-to-build",
+   "title": "Light Students Up: The Need to Build in Education Right Now",
+   "summary": "What if students’ anger about AI in schools isn’t really about AI at all—but about how irrelevant school already feels to their lives?",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-18T15:23:29.000Z",
+   "fetched_at": "2026-11-19T12:30:06.137Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4916",
+   "url": "https://teaforteaching.com/472-relational-portfolio-marking/",
+   "title": "472. Relational Portfolio Marking",
+   "summary": "Advocates of anonymous grading argue that it provides a more equitable evaluation of student learning, however this approach breaks down when students use generative AI. In this episode, Cathy Elliott joins us to discuss how portfolio-based relational marking can provide a more direct measure of student learning.…",
+   "author": "admin",
+   "published_at": "2026-11-18T11:00:22.000Z",
+   "fetched_at": "2026-11-30T12:30:05.944Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241765",
+   "url": "https://corp.kaltura.com/blog/trusted-platforms-for-hosting-live-webinars/",
+   "title": "Trusted Platforms for Hosting Live Webinars: Top 8 in 2026",
+   "summary": "The post Trusted Platforms for Hosting Live Webinars: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-18T09:39:16.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "edtechie",
+   "guid": "https://blog.edtechie.net/?p=14618",
+   "url": "https://blog.edtechie.net/ai/em-dash-paranoia/",
+   "title": "Em dash paranoia",
+   "summary": "One of the insidious aspects of AI slop writing is the reverse impact it has actual human writing. There are many tell tale characteristics of AI writing, and once you spot them you see them everywhere. I moaned about this before, all that “This wasn’t a joke. It was a revolution.’ style dramatics. I’m currently…",
+   "author": "mweller",
+   "published_at": "2026-11-17T16:06:29.000Z",
+   "fetched_at": "2026-11-18T12:30:05.829Z"
+  },
+  {
+   "source_id": "lanceeaton",
+   "guid": "https://aiedusimplified.substack.com/p/looking-for-ingredients-is-not-the",
+   "url": "https://aiedusimplified.substack.com/p/looking-for-ingredients-is-not-the",
+   "title": "\"Looking for ingredients is not the friction that I want.\"",
+   "summary": "Part 2 of an interview with Jayson Leek",
+   "author": "Lance Eaton",
+   "published_at": "2026-11-17T10:30:43.000Z",
+   "fetched_at": "2026-11-17T12:30:06.175Z"
+  },
+  {
+   "source_id": "edtechie",
+   "guid": "https://blog.edtechie.net/?p=14606",
+   "url": "https://blog.edtechie.net/ai/the-apocalypse-of-farce/",
+   "title": "The Apocalypse of Farce",
+   "summary": "With the Microsoft outage, the planes being grounded in the US and most catastrophically of all, the NYT’s Spelling Bee site being offline last week, it really felt that the complexity of modern systems has surpassed our ability to control them. These failures may, or may not, be AI related, but what they demonstrate…",
+   "author": "mweller",
+   "published_at": "2026-11-17T10:29:32.000Z",
+   "fetched_at": "2026-11-17T12:30:06.175Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=241747",
+   "url": "https://corp.kaltura.com/blog/video-platforms-for-organizing-training-content/",
+   "title": "Best video platforms for organizing training content: Top 8 in 2026",
+   "summary": "The post Best video platforms for organizing training content: Top 8 in 2026 appeared first on Kaltura.",
+   "author": null,
+   "published_at": "2026-11-17T09:39:05.000Z",
+   "fetched_at": "2026-11-23T12:30:05.439Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/signaling-the-future",
+   "url": "https://michaelbhorn.substack.com/p/signaling-the-future",
+   "title": "Signaling the Future",
+   "summary": "Amit Sevak, the CEO of ETS, joined me to talk about the future of ETS and educational assessment more broadly in the age of AI.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-16T15:11:32.000Z",
+   "fetched_at": "2026-11-17T12:30:06.176Z"
+  },
+  {
+   "source_id": "kaltura",
+   "guid": "https://corp.kaltura.com/?post_type=blog&p=242531",
+   "url": "https://corp.kaltura.com/blog/the-anatomy-of-a-one-take-video/",
+   "title": "The anatomy of a one-take video: Everything you need, right in your browser",
+   "summary": "The post The anatomy of a one-take video: Everything you need, right in your browser appeared first on Kaltura.",
+   "author": "elior Levy",
+   "published_at": "2026-11-16T12:37:23.000Z",
+   "fetched_at": "2026-11-17T12:30:06.174Z"
+  },
+  {
+   "source_id": "edtechie",
+   "guid": "https://blog.edtechie.net/?p=14603",
+   "url": "https://blog.edtechie.net/openness/reclaim-trespass/",
+   "title": "Reclaim Trespass",
+   "summary": "This post is even less coherent than usual because a) it’s some vague ideas attempting to knit a few different thoughts together b) I have Covid like it’s 2020 and am high on Sudafed. I read Nick Hayes The Book of Trespass recently. He sets out how the annexation of land is linked to slavery, colonialism, oppression…",
+   "author": "mweller",
+   "published_at": "2026-11-16T10:34:51.000Z",
+   "fetched_at": "2026-11-16T12:30:05.671Z"
+  },
+  {
+   "source_id": "moodle",
+   "guid": "https://moodle.com/?p=282174",
+   "url": "https://moodle.com/news/coassemble-is-now-a-moodle-certified-integration/",
+   "title": "Coassemble is now a Moodle Certified Integration",
+   "summary": "The post Coassemble is now a Moodle Certified Integration appeared first on Moodle.",
+   "author": "Niamh McCollum",
+   "published_at": "2026-11-16T01:44:00.000Z",
+   "fetched_at": "2026-11-16T12:30:05.636Z"
+  },
+  {
+   "source_id": "michaelhorn",
+   "guid": "https://michaelbhorn.substack.com/p/how-well-do-you-know-stem-educations",
+   "url": "https://michaelbhorn.substack.com/p/how-well-do-you-know-stem-educations",
+   "title": "How well do you know STEM education's history?",
+   "summary": "Sputnik to computer science degrees.",
+   "author": "Michael B. Horn",
+   "published_at": "2026-11-14T11:49:30.000Z",
+   "fetched_at": "2026-11-14T12:30:05.599Z"
+  },
+  {
+   "source_id": "moodle",
+   "guid": "https://moodle.com/?p=217238",
+   "url": "https://newmoodle.wpenginepowered.com/news/what-is-an-lms-learning-management-systems-explained/",
+   "title": "What is a learning management system (LMS), and what should a modern one support?",
+   "summary": "The post What is a learning management system (LMS), and what should a modern one support? appeared first on Moodle.",
+   "author": "Moodle",
+   "published_at": "2026-11-14T07:53:00.000Z",
+   "fetched_at": "2026-12-04T12:30:05.185Z"
+  },
+  {
+   "source_id": "marcwatkins",
+   "guid": "https://marcwatkins.substack.com/p/our-course-materials-have-a-new-audience",
+   "url": "https://marcwatkins.substack.com/p/our-course-materials-have-a-new-audience",
+   "title": "Our Course Materials Have a New Audience",
+   "summary": "We need to create transparent directions for students and chatbots",
+   "author": "Marc Watkins",
+   "published_at": "2026-11-13T13:05:40.000Z",
+   "fetched_at": "2026-11-14T12:30:05.598Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4913",
+   "url": "https://teaforteaching.com/471-embedded-supports/",
+   "title": "471. Embedded Supports",
+   "summary": "Most students who enter community colleges leave without completing a degree or other educational credential within 6 years. In this episode, Kelli Bird joins us to discuss her study examining the effects of embedding tutoring and advising support in gateway courses on student persistence and success. Kelli is a…",
+   "author": "admin",
+   "published_at": "2026-11-11T11:00:03.000Z",
+   "fetched_at": "2026-11-30T12:30:05.944Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4908",
+   "url": "https://teaforteaching.com/470-students-as-partners-in-assessment-review/",
+   "title": "470. Students as Partners in Assessment Review",
+   "summary": "Institutional assessment of general education often involves faculty and institutional research offices, but rarely involves direct student input. In this episode, Jessamyn Neuhaus, Amanda Johnson Sanguiliano, and Collie Fulford join us to discuss how one institution has used a students-as-partners approach to their…",
+   "author": "admin",
+   "published_at": "2026-11-04T11:00:02.000Z",
+   "fetched_at": "2026-11-30T12:30:05.944Z"
+  },
+  {
+   "source_id": "teaforteaching",
+   "guid": "https://teaforteaching.com/?p=4905",
+   "url": "https://teaforteaching.com/469-first-semester-grades/",
+   "title": "469. First-Semester Grades",
+   "summary": "The transition from high school to college can be challenging for students, especially for first-generation students and students with weaker preparation for this transition. In this episode, Timothy McKay joins us to explore a proposed pilot program at the University of Michigan that attempts to cushion this…",
+   "author": "admin",
+   "published_at": "2026-10-28T10:00:54.000Z",
+   "fetched_at": "2026-11-30T12:30:05.944Z"
+  }
+ ],
+ "status": [
+  {
+   "source_id": "annamills",
+   "last_attempt": "2026-12-12T12:30:05.734Z",
+   "last_success": "2026-12-12T12:30:05.734Z",
+   "last_error": null
+  },
+  {
+   "source_id": "danmeyer",
+   "last_attempt": "2026-12-12T12:30:05.755Z",
+   "last_success": "2026-12-12T12:30:05.755Z",
+   "last_error": null
+  },
+  {
+   "source_id": "derekbruff",
+   "last_attempt": "2026-12-12T12:30:05.741Z",
+   "last_success": "2026-12-12T12:30:05.741Z",
+   "last_error": null
+  },
+  {
+   "source_id": "edtechie",
+   "last_attempt": "2026-12-12T12:30:05.437Z",
+   "last_success": "2026-12-12T12:30:05.437Z",
+   "last_error": null
+  },
+  {
+   "source_id": "joshbrake",
+   "last_attempt": "2026-12-12T12:30:05.439Z",
+   "last_success": "2026-12-12T12:30:05.439Z",
+   "last_error": null
+  },
+  {
+   "source_id": "kaltura",
+   "last_attempt": "2026-12-12T12:30:05.437Z",
+   "last_success": "2026-12-12T12:30:05.437Z",
+   "last_error": null
+  },
+  {
+   "source_id": "lanceeaton",
+   "last_attempt": "2026-12-12T12:30:05.438Z",
+   "last_success": "2026-12-12T12:30:05.438Z",
+   "last_error": null
+  },
+  {
+   "source_id": "marcwatkins",
+   "last_attempt": "2026-12-12T12:30:05.438Z",
+   "last_success": "2026-12-12T12:30:05.438Z",
+   "last_error": null
+  },
+  {
+   "source_id": "michaelhorn",
+   "last_attempt": "2026-12-12T12:30:05.439Z",
+   "last_success": "2026-12-12T12:30:05.439Z",
+   "last_error": null
+  },
+  {
+   "source_id": "mikecaulfield",
+   "last_attempt": "2026-12-12T12:30:05.439Z",
+   "last_success": "2026-12-12T12:30:05.439Z",
+   "last_error": null
+  },
+  {
+   "source_id": "moodle",
+   "last_attempt": "2026-12-12T12:30:05.401Z",
+   "last_success": "2026-12-07T12:30:05.376Z",
+   "last_error": "HTTP 404"
+  },
+  {
+   "source_id": "teaforteaching",
+   "last_attempt": "2026-12-12T12:30:05.767Z",
+   "last_success": "2026-12-12T12:30:05.767Z",
+   "last_error": null
+  }
+ ]
+}
